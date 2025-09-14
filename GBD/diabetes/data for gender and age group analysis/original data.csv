@@ -1,0 +1,121 @@
+measure,location,sex,age,cause,metric,year,val,upper,lower
+DALYs (Disability-Adjusted Life Years),Global,Male,<5 years,Diabetes mellitus,Rate,2021,34.054667178990535,46.73585210369673,21.087547995283206
+DALYs (Disability-Adjusted Life Years),Global,Female,<5 years,Diabetes mellitus,Rate,2021,20.83435646743753,29.83402055818739,11.808751996052061
+DALYs (Disability-Adjusted Life Years),Global,Male,5-9 years,Diabetes mellitus,Rate,2021,16.335237011561194,20.350912308312967,11.77751520948965
+DALYs (Disability-Adjusted Life Years),Global,Female,5-9 years,Diabetes mellitus,Rate,2021,12.789636025795163,17.157478316427664,8.350192035029737
+DALYs (Disability-Adjusted Life Years),Global,Male,10-14 years,Diabetes mellitus,Rate,2021,20.94485853931113,26.215390928355372,15.789295440538602
+DALYs (Disability-Adjusted Life Years),Global,Female,10-14 years,Diabetes mellitus,Rate,2021,25.80888637506463,35.478412832873964,17.741356837345947
+DALYs (Disability-Adjusted Life Years),Global,Male,15-19 years,Diabetes mellitus,Rate,2021,85.30434304467872,110.82077826073707,67.29588877439998
+DALYs (Disability-Adjusted Life Years),Global,Female,15-19 years,Diabetes mellitus,Rate,2021,95.09642403704099,119.9446634379432,76.75729277143587
+DALYs (Disability-Adjusted Life Years),Global,Male,20-24 years,Diabetes mellitus,Rate,2021,163.940060129611,216.57353460569382,123.62031228362056
+DALYs (Disability-Adjusted Life Years),Global,Female,20-24 years,Diabetes mellitus,Rate,2021,155.9715828553755,203.92089319917736,119.06898170544237
+DALYs (Disability-Adjusted Life Years),Global,Male,25-29 years,Diabetes mellitus,Rate,2021,247.07966442515024,324.17820177371374,182.92152866737635
+DALYs (Disability-Adjusted Life Years),Global,Female,25-29 years,Diabetes mellitus,Rate,2021,228.5460496452834,295.96579628113886,170.75823354668313
+DALYs (Disability-Adjusted Life Years),Global,Male,30-34 years,Diabetes mellitus,Rate,2021,380.5431955311898,500.5435733273996,290.3721124572844
+DALYs (Disability-Adjusted Life Years),Global,Female,30-34 years,Diabetes mellitus,Rate,2021,313.4751317648042,414.296704531062,233.29220311613471
+DALYs (Disability-Adjusted Life Years),Global,Male,35-39 years,Diabetes mellitus,Rate,2021,546.4938930387867,710.8504893562521,416.76043029679215
+DALYs (Disability-Adjusted Life Years),Global,Female,35-39 years,Diabetes mellitus,Rate,2021,454.7668001188289,592.0039740648758,344.7999104234148
+DALYs (Disability-Adjusted Life Years),Global,Male,40-44 years,Diabetes mellitus,Rate,2021,873.2187832221783,1095.7338460263418,687.9709949446255
+DALYs (Disability-Adjusted Life Years),Global,Female,40-44 years,Diabetes mellitus,Rate,2021,703.3128050279931,884.3515827287689,550.9747580207732
+DALYs (Disability-Adjusted Life Years),Global,Male,45-49 years,Diabetes mellitus,Rate,2021,1276.9149209986203,1583.0567913200505,1028.447089150344
+DALYs (Disability-Adjusted Life Years),Global,Female,45-49 years,Diabetes mellitus,Rate,2021,1044.7626900381981,1309.3706139059661,829.7057822488556
+DALYs (Disability-Adjusted Life Years),Global,Male,50-54 years,Diabetes mellitus,Rate,2021,1844.714256028095,2283.4701365349606,1514.331861154438
+DALYs (Disability-Adjusted Life Years),Global,Female,50-54 years,Diabetes mellitus,Rate,2021,1548.8492505953732,1918.9751818172347,1263.7309098471605
+DALYs (Disability-Adjusted Life Years),Global,Male,55-59 years,Diabetes mellitus,Rate,2021,2516.8612157492726,3070.5185212580386,2110.608671247202
+DALYs (Disability-Adjusted Life Years),Global,Female,55-59 years,Diabetes mellitus,Rate,2021,2190.008524360613,2684.269133515795,1829.6448029204225
+DALYs (Disability-Adjusted Life Years),Global,Male,60-64 years,Diabetes mellitus,Rate,2021,3384.7252219751517,4071.8061227955573,2845.5167068600504
+DALYs (Disability-Adjusted Life Years),Global,Female,60-64 years,Diabetes mellitus,Rate,2021,3089.872663263602,3755.3900122999917,2612.787805342615
+DALYs (Disability-Adjusted Life Years),Global,Male,65-69 years,Diabetes mellitus,Rate,2021,4008.3948809521876,4753.666536653728,3343.9169119683197
+DALYs (Disability-Adjusted Life Years),Global,Female,65-69 years,Diabetes mellitus,Rate,2021,3715.5804301770395,4449.272273120144,3168.8855619610304
+DALYs (Disability-Adjusted Life Years),Global,Male,70-74 years,Diabetes mellitus,Rate,2021,4622.959883424321,5457.065991749183,3894.311222518457
+DALYs (Disability-Adjusted Life Years),Global,Female,70-74 years,Diabetes mellitus,Rate,2021,4173.782096641886,4982.713268034321,3557.4108819249286
+DALYs (Disability-Adjusted Life Years),Global,Male,75-79 years,Diabetes mellitus,Rate,2021,5127.6361218627735,6016.281452166285,4424.312327539093
+DALYs (Disability-Adjusted Life Years),Global,Female,75-79 years,Diabetes mellitus,Rate,2021,4672.288332535253,5430.54679317031,4061.449774441256
+DALYs (Disability-Adjusted Life Years),Global,Male,80-84 years,Diabetes mellitus,Rate,2021,5168.031279815715,6008.20945357741,4490.003910768463
+DALYs (Disability-Adjusted Life Years),Global,Female,80-84 years,Diabetes mellitus,Rate,2021,4787.705808463434,5509.335635951997,4190.279658383104
+DALYs (Disability-Adjusted Life Years),Global,Male,85-89 years,Diabetes mellitus,Rate,2021,5713.468565586599,6544.82390966707,5017.164636362704
+DALYs (Disability-Adjusted Life Years),Global,Female,85-89 years,Diabetes mellitus,Rate,2021,4732.364837411965,5445.0973373964425,4042.133860271279
+DALYs (Disability-Adjusted Life Years),Global,Male,90-94 years,Diabetes mellitus,Rate,2021,6208.311576047619,7028.94189717733,5459.301267733493
+DALYs (Disability-Adjusted Life Years),Global,Female,90-94 years,Diabetes mellitus,Rate,2021,5006.043610465647,5748.575834676587,4185.558784050602
+DALYs (Disability-Adjusted Life Years),Global,Male,95+ years,Diabetes mellitus,Rate,2021,6090.891350626159,6987.315772808034,5155.933710025514
+DALYs (Disability-Adjusted Life Years),Global,Female,95+ years,Diabetes mellitus,Rate,2021,5377.5340851085575,6156.132297593732,4261.040202231231
+Prevalence,Global,Male,<5 years,Diabetes mellitus,Rate,2021,26.94704243284,33.82665153213,21.06065124214
+Prevalence,Global,Female,<5 years,Diabetes mellitus,Rate,2021,20.637343431359998,27.29606557187,14.70137478945
+Prevalence,Global,Male,5-9 years,Diabetes mellitus,Rate,2021,79.56887794108,108.99432319365,55.82600191668
+Prevalence,Global,Female,5-9 years,Diabetes mellitus,Rate,2021,80.19273412032001,113.72141408312001,54.04766752767
+Prevalence,Global,Male,10-14 years,Diabetes mellitus,Rate,2021,133.64213801741002,180.67186301351,96.93632148699
+Prevalence,Global,Female,10-14 years,Diabetes mellitus,Rate,2021,143.71657633662,194.82613778837,102.68534602243
+Prevalence,Global,Male,15-19 years,Diabetes mellitus,Rate,2021,891.23747052317,1075.63157399863,712.38494878451
+Prevalence,Global,Female,15-19 years,Diabetes mellitus,Rate,2021,882.39622042616,1071.12496255023,712.7921637297
+Prevalence,Global,Male,20-24 years,Diabetes mellitus,Rate,2021,2027.65425406842,2446.20915725024,1664.66112293288
+Prevalence,Global,Female,20-24 years,Diabetes mellitus,Rate,2021,1840.93483002653,2223.42291070188,1518.37200961452
+Prevalence,Global,Male,95+ years,Diabetes mellitus,Rate,2021,21884.75433005715,24133.0437730223,19904.3146759564
+Prevalence,Global,Female,95+ years,Diabetes mellitus,Rate,2021,17802.58279115914,19788.87914913033,16138.716341761768
+Prevalence,Global,Male,25-29 years,Diabetes mellitus,Rate,2021,3216.8204610327502,3765.44685368587,2758.89512502557
+Prevalence,Global,Female,25-29 years,Diabetes mellitus,Rate,2021,2854.3153251549697,3342.78592844991,2430.86031828328
+Prevalence,Global,Male,30-34 years,Diabetes mellitus,Rate,2021,4552.38523128227,5211.968175388771,3915.3046473941004
+Prevalence,Global,Female,30-34 years,Diabetes mellitus,Rate,2021,3922.39858734778,4528.10607757304,3366.72069353839
+Prevalence,Global,Male,35-39 years,Diabetes mellitus,Rate,2021,5995.01243608548,6818.28611341405,5179.91575774332
+Prevalence,Global,Female,35-39 years,Diabetes mellitus,Rate,2021,5074.59729078449,5765.43713298313,4374.094402508899
+Prevalence,Global,Male,40-44 years,Diabetes mellitus,Rate,2021,7868.42789181432,8853.25327693357,6896.9040888747295
+Prevalence,Global,Female,40-44 years,Diabetes mellitus,Rate,2021,6577.31401850693,7403.88954496546,5733.60311068405
+Prevalence,Global,Male,45-49 years,Diabetes mellitus,Rate,2021,10341.6810425454,11557.49407278914,9296.27009182032
+Prevalence,Global,Female,45-49 years,Diabetes mellitus,Rate,2021,8700.861214571889,9788.258983697,7795.0035117362495
+Prevalence,Global,Male,50-54 years,Diabetes mellitus,Rate,2021,13149.53416761957,14679.451677573748,11886.5518627823
+Prevalence,Global,Female,50-54 years,Diabetes mellitus,Rate,2021,11324.85493504238,12775.36540890391,10128.61133812821
+Prevalence,Global,Male,55-59 years,Diabetes mellitus,Rate,2021,16231.04318014916,17953.05278561865,14687.05502960254
+Prevalence,Global,Female,55-59 years,Diabetes mellitus,Rate,2021,14451.04635715011,16094.97733626506,12960.46885455524
+Prevalence,Global,Male,60-64 years,Diabetes mellitus,Rate,2021,19737.62795211803,21547.78161133764,17869.583750578462
+Prevalence,Global,Female,60-64 years,Diabetes mellitus,Rate,2021,17988.00385484087,19699.1854303018,16299.80492177025
+Prevalence,Global,Male,65-69 years,Diabetes mellitus,Rate,2021,22480.59496509343,24439.67713415627,20572.31001954462
+Prevalence,Global,Female,65-69 years,Diabetes mellitus,Rate,2021,20480.43347781027,22431.11245185762,18647.76360063411
+Prevalence,Global,Male,70-74 years,Diabetes mellitus,Rate,2021,25027.72893560174,27133.58617397119,22958.43286442001
+Prevalence,Global,Female,70-74 years,Diabetes mellitus,Rate,2021,22274.916357119688,24248.52297498091,20406.51490334034
+Prevalence,Global,Male,75-79 years,Diabetes mellitus,Rate,2021,26065.107898445272,28258.31442245021,24003.783047254503
+Prevalence,Global,Female,75-79 years,Diabetes mellitus,Rate,2021,23121.16696368568,25123.81910144913,21247.947491804138
+Prevalence,Global,Male,80-84 years,Diabetes mellitus,Rate,2021,25469.55329346054,27677.024975739638,23502.336550736138
+Prevalence,Global,Female,80-84 years,Diabetes mellitus,Rate,2021,22395.514094910523,24384.433448669803,20649.759296355878
+Prevalence,Global,Male,85-89 years,Diabetes mellitus,Rate,2021,24632.0531650186,26870.81084138157,22710.38372381692
+Prevalence,Global,Female,85-89 years,Diabetes mellitus,Rate,2021,21318.30738247785,23321.26686144108,19674.95211412293
+Prevalence,Global,Male,90-94 years,Diabetes mellitus,Rate,2021,23358.42459240132,25605.26193856746,21434.26879114313
+Prevalence,Global,Female,90-94 years,Diabetes mellitus,Rate,2021,19678.94687898939,21625.10499369017,18031.45756767784
+Incidence,Global,Male,<5 years,Diabetes mellitus,Rate,2021,11.32437366734,15.085143454279999,8.15985750095
+Incidence,Global,Female,<5 years,Diabetes mellitus,Rate,2021,9.81384052658,13.932361525440001,6.25913284268
+Incidence,Global,Male,5-9 years,Diabetes mellitus,Rate,2021,10.76980126201,16.44248595472,6.44093697804
+Incidence,Global,Female,5-9 years,Diabetes mellitus,Rate,2021,13.2000372956,19.28126322452,8.552447276410001
+Incidence,Global,Male,10-14 years,Diabetes mellitus,Rate,2021,10.23521136735,16.23120211206,5.06390709119
+Incidence,Global,Female,10-14 years,Diabetes mellitus,Rate,2021,10.93958125838,17.20861376515,5.63370602999
+Incidence,Global,Male,15-19 years,Diabetes mellitus,Rate,2021,187.42319825164,237.06936744857,143.19146411449
+Incidence,Global,Female,15-19 years,Diabetes mellitus,Rate,2021,163.01209069823,206.99038395222001,122.09259768492998
+Incidence,Global,Male,20-24 years,Diabetes mellitus,Rate,2021,241.98844778601003,305.43446344873,185.54924242679
+Incidence,Global,Female,20-24 years,Diabetes mellitus,Rate,2021,205.95323151043002,264.13750115235,154.45350845842
+Incidence,Global,Male,25-29 years,Diabetes mellitus,Rate,2021,222.40706591289003,299.70545247033004,151.92985704461998
+Incidence,Global,Female,25-29 years,Diabetes mellitus,Rate,2021,191.0854688123,257.16044719732,130.95676380812
+Incidence,Global,Male,30-34 years,Diabetes mellitus,Rate,2021,273.04661827264,347.527425692,201.10331678108003
+Incidence,Global,Female,30-34 years,Diabetes mellitus,Rate,2021,222.45696294580998,287.97850119374,162.02066608791
+Incidence,Global,Male,35-39 years,Diabetes mellitus,Rate,2021,362.47572441328003,470.90643341681,268.0692518315
+Incidence,Global,Female,35-39 years,Diabetes mellitus,Rate,2021,286.55565394016,377.36809160509,208.27166468348003
+Incidence,Global,Male,40-44 years,Diabetes mellitus,Rate,2021,477.98895859675,580.31595054498,382.52725076549996
+Incidence,Global,Female,40-44 years,Diabetes mellitus,Rate,2021,404.31172306111,491.09978099691,326.36367235923
+Incidence,Global,Male,45-49 years,Diabetes mellitus,Rate,2021,600.79923666145,786.8088234354999,456.47793730288004
+Incidence,Global,Female,45-49 years,Diabetes mellitus,Rate,2021,553.42346377378,737.3235456367199,416.39677110179
+Incidence,Global,Male,50-54 years,Diabetes mellitus,Rate,2021,695.46583308447,848.51933521606,562.07996695163
+Incidence,Global,Female,50-54 years,Diabetes mellitus,Rate,2021,684.26160992067,826.3477306156401,557.94051894085
+Incidence,Global,Male,55-59 years,Diabetes mellitus,Rate,2021,779.8187040161,954.1841791269001,604.60214631372
+Incidence,Global,Female,55-59 years,Diabetes mellitus,Rate,2021,809.8557058157801,980.26725855121,643.2726986630299
+Incidence,Global,Male,60-64 years,Diabetes mellitus,Rate,2021,822.4793697268499,996.5050997700099,658.98211740744
+Incidence,Global,Female,60-64 years,Diabetes mellitus,Rate,2021,808.09764903725,975.5301975293,638.6913695232699
+Incidence,Global,Male,65-69 years,Diabetes mellitus,Rate,2021,737.52721016649,898.24817828042,597.3554775437
+Incidence,Global,Female,65-69 years,Diabetes mellitus,Rate,2021,639.16138976024,778.37670871799,512.65398364448
+Incidence,Global,Male,70-74 years,Diabetes mellitus,Rate,2021,560.22369882637,717.26498168255,425.15488562424997
+Incidence,Global,Female,70-74 years,Diabetes mellitus,Rate,2021,466.88791277954,610.8065657501201,346.97053699143004
+Incidence,Global,Male,75-79 years,Diabetes mellitus,Rate,2021,299.79282297634,376.49763703363,237.38944942455
+Incidence,Global,Female,75-79 years,Diabetes mellitus,Rate,2021,285.03559300512,360.41360259083,224.1356388078
+Incidence,Global,Male,80-84 years,Diabetes mellitus,Rate,2021,130.19449696377,193.47619965104,85.58627728680001
+Incidence,Global,Female,80-84 years,Diabetes mellitus,Rate,2021,142.76087454659,206.00465070934,96.58450951204
+Incidence,Global,Male,85-89 years,Diabetes mellitus,Rate,2021,57.32709174854,79.0022903465,40.72979161907
+Incidence,Global,Female,85-89 years,Diabetes mellitus,Rate,2021,59.20981337053,81.36668731496,42.86886803179
+Incidence,Global,Male,90-94 years,Diabetes mellitus,Rate,2021,22.864325066499998,32.7799061913,15.32319645648
+Incidence,Global,Female,90-94 years,Diabetes mellitus,Rate,2021,21.72483344141,31.26203253677,14.99261970289
+Incidence,Global,Male,95+ years,Diabetes mellitus,Rate,2021,20.16441080461,29.29368470485,12.66117520777
+Incidence,Global,Female,95+ years,Diabetes mellitus,Rate,2021,19.70246434661,30.021854910930003,12.53695321781

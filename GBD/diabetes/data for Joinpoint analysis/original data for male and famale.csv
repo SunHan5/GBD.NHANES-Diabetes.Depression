@@ -1,0 +1,385 @@
+measure,location,sex,age,cause,metric,year,val,upper,lower
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1990,13447723.517112723,15521766.76046053,11769578.517668646
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1990,14056277.863573851,16201809.459723197,12379844.27971065
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1990,500.7077544339626,577.9319428740432,438.224300396782
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1990,530.8501767124925,611.8784430865996,467.5378921320382
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1995,16229101.4903957,18782030.19986265,14205877.429748133
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1995,16669065.55002485,19177367.446008563,14689783.008505085
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1995,562.4523195768853,650.9292247958139,492.333399770485
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1995,587.2195003148755,675.5822091648754,517.4931379387039
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1994,15671759.29615029,18193455.22644283,13736722.13541789
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1994,16157680.931857623,18497110.51285508,14191505.350391041
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1994,550.2226536621478,638.7573357150712,482.28508128158035
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1994,576.6067004589601,660.0921200153884,506.44130857297995
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1993,15093476.737090444,17456771.19851582,13279820.469880305
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1993,15615346.172563598,17970603.528245278,13800326.953158164
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1993,537.0944153537619,621.1911598731238,472.5562927291592
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1993,564.6974152216952,649.8705344236354,499.0609156878723
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1991,13957387.562665181,16087618.495589778,12265509.620889077
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1991,14508754.446715234,16728984.981070291,12811723.23080535
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1991,511.52750858037564,589.5988322380027,449.52148456669806
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1991,539.7715255993917,622.3711193214087,476.63660028477614
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1992,14504771.77033985,16767988.855322171,12732972.342006505
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1992,15054901.168118777,17310616.384339333,13341398.490192404
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1992,523.6112163603333,605.3116298186358,459.65060612079486
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1992,552.0548633662443,634.7706873744999,489.2216719572208
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1996,16749444.604223615,19427803.697990716,14631195.351247571
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1996,17140923.310593694,19741095.074559767,15127576.585239522
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1996,573.0645078155361,664.701727561668,500.59085306036604
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1996,596.0797396729442,686.5013394949285,526.0651220135335
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2001,19828064.805320844,23156541.528275695,17236876.756284073
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2001,19838119.397306353,23090078.95895137,17353044.33943021
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2001,637.4594473894186,744.4678192752095,554.154429071252
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2001,647.0948772896734,753.169769337122,566.0348076617865
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1999,18558575.908769872,21543529.706151865,16072667.009496924
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1999,18754656.71917395,21802421.723019287,16415122.430994786
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1999,611.567104610035,709.9313088589712,529.648097713915
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1999,627.6048928348084,729.5951482292714,549.314834626763
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2000,19189372.05158386,22425704.857799478,16679790.253962016
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2000,19270483.361444995,22446227.38206113,16917298.34022029
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2000,624.6156016516777,729.9584944501206,542.9285125587189
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2000,636.7063151616445,741.6344705865694,558.9559164998641
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1998,17931817.59348396,20815480.46058667,15601527.167072963
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1998,18139883.03645994,21035454.1460154,15898129.719358824
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1998,598.2553250274234,694.4623412339076,520.5103530415716
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1998,614.8007860690939,712.9380998927593,538.8228043612401
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,1997,17310306.818428405,20073349.36843308,15106800.776421247
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,1997,17628918.155113097,20361512.07213991,15500050.656540576
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,1997,584.788566235608,678.131550170766,510.3482254309582
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,1997,605.1850656590362,698.9925820672802,532.1029397130764
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2003,21351368.04871292,24994897.064188793,18596290.85753401
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2003,21286940.52410064,24970140.895909123,18508420.139925122
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2003,669.4351656592119,783.6717075283065,583.0544919865504
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2003,676.4933902629898,793.5445326627922,588.1927407413916
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2002,20554441.302771054,24004249.539864544,17841762.90913479
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2002,20556083.91101701,24041616.07273885,17923368.97522921
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2002,652.6011633391034,762.1321807801127,566.4739342222884
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2002,661.8693930193534,774.09733809949,577.1006479565383
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2005,22755136.734589137,26720744.821906187,19768050.04417783
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2005,22507562.28283715,26547434.002214067,19523794.716821853
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2005,695.6045005260196,816.8296491610113,604.291889683605
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2005,696.5971944324917,821.6290957206653,604.2511602771247
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2007,24161755.803390343,28398293.743647806,20903651.26347138
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2007,23694735.440446045,27791134.322845705,20527557.60772293
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2007,719.604604251044,845.7805424858685,622.5691467646334
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2007,713.7523698246356,837.147476615695,618.3480261279573
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2006,23386219.4585435,27406603.343749393,20287958.657622494
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2006,23074774.729885228,27205916.059249826,19954934.31366897
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2006,705.7140354169749,827.0351125831063,612.2193969839375
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2006,704.598713819658,830.744988327276,609.3329714528861
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2009,25892425.460309807,30414444.34441655,22193497.918293916
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2009,25205934.661315706,29540441.756577455,21696446.172796674
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2009,750.7861203765484,881.9082131859768,643.5306814034366
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2009,738.667178050886,865.6911574160462,635.820606675972
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2004,22049255.714275114,25853149.258668303,19151560.147023223
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2004,21871209.549103986,25625963.46554832,19040312.560266756
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2004,682.6457098237288,800.4143838486327,592.9329561148105
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2004,685.9616475562209,803.724553028354,597.1742963964732
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2008,25036112.293770134,29489140.564598102,21661509.181717157
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2008,24425140.74739077,28815801.455768257,20998114.896870844
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2008,735.7368120932697,866.5980570700074,636.5672722458349
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2008,725.7124899909085,856.1664901678466,623.8897210265282
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2014,30868530.584781818,36790197.49095479,26285503.03175442
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2014,29884346.73877699,35296521.502121866,25567026.16996661
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2014,841.6292664660816,1003.0832806379092,716.6732013545835
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2014,821.3566585014121,970.1076356502103,702.6972135727972
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2013,29681627.886608798,35400036.51800482,25333302.540879227
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2013,28714731.27203681,34243199.37700951,24512150.050883062
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2013,819.2360322811273,977.0685614147675,699.2188682323145
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2013,799.1559953272324,953.0180805826433,682.1944975191277
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2011,27675415.391087513,32721096.934188392,23792807.509005994
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2011,26747674.654033896,31670514.631415613,22865662.724221326
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2011,782.8508225373272,925.5773504126763,673.0240058075494
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2011,763.644349576806,904.1911066771055,652.81316467812
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2012,28608246.16969132,34016277.43104099,24404245.054710023
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2012,27708433.95575495,32640278.88768535,23791025.130163047
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2012,799.4103856323812,950.5289243398576,681.9364890295675
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2012,781.0333591135011,920.0500722183737,670.611132474545
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2015,32022553.42195324,38277628.669247195,27265837.209967118
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2015,31104223.592411574,36834015.06154434,26454133.506687384
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2015,862.4952251911299,1030.9693772337248,734.377864705608
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2015,844.3903846882681,999.9377754929338,718.153787119644
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2010,26785858.418509465,31566399.204644207,22926329.895262636
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2010,25955235.729825217,30674343.97845009,22304351.728376493
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2010,766.9131444294624,903.7860983996242,656.4099412267959
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2010,750.5697232851173,887.0362077043944,644.9939919283554
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2019,37550893.97974454,45197627.463612124,31582243.741633415
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2019,36347922.283224165,43430861.29113579,30889525.843358465
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2019,965.8747219566293,1162.5620919455032,812.3505903526867
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2019,942.2496421712565,1125.8611480428253,800.7512629181983
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2021,40100300.73927449,48344826.08592959,33527362.73256287
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2021,38838286.3111252,46503160.39270904,33022250.18168988
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2021,1012.7894994837505,1221.0165837046402,846.7807047558031
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2021,987.7584696493352,1182.6961204053475,839.8415687692196
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2020,38934717.785151824,46943202.08865622,32879112.07289929
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2020,37582301.781389296,45322700.4832995,31814183.451100156
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2020,991.7353636910364,1195.7254667444797,837.4884941862935
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2020,964.5278135551473,1163.1806230457996,816.4924272766993
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2017,34652022.10878469,41337908.24324724,29456817.697697334
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2017,33616806.27109811,40208619.93724516,28620343.327084996
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2017,911.2653067704731,1087.0881219651153,774.6438557468507
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2017,891.0005749723308,1065.7140715276853,758.5712382875109
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2018,36155245.011973724,43408974.549362995,30757905.089723058
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2018,35014035.71294827,41985672.925982505,29720982.980543632
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2018,940.067377563935,1128.6705664377291,799.7319107498952
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2018,917.5585627076682,1100.2534532182588,778.8517339005828
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Number,2016,33306304.36514279,39659705.68603197,28424949.423757754
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Number,2016,32349796.731989533,38502975.858472735,27572945.235243306
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Diabetes mellitus,Rate,2016,886.2801028701659,1055.343986828009,756.3873440648923
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Diabetes mellitus,Rate,2016,867.6069485085422,1032.6324356787745,739.4939472150235
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1990,70202865.37769534,76325917.53733115,64729398.72652842
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1990,68905011.52136342,74617564.62697968,63408652.51799585
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1990,2613.90852015692,2841.8920664599,2410.11140963577
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1990,2602.27052264545,2818.01112303971,2394.69472081998
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1991,73036849.32151492,79330163.3682222,67398567.02489454
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1991,71688997.5604501,77462475.42791918,66078579.0039573
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1991,2676.74429761703,2907.38941229716,2470.1055922780697
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1991,2667.05730833123,2881.84893417226,2458.33200426663
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1992,76123910.9223961,82666861.51004353,70294941.78972343
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1992,74669643.30551666,80605129.292586,68934167.95356184
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1992,2748.0152203213497,2984.21075445511,2537.5938730564
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1992,2738.09434364982,2955.74531784172,2527.77764834869
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1993,79338955.4632814,86092704.53754392,73283832.16783524
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1993,77741883.67160273,83946111.04754105,71825343.6388055
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1993,2823.240174652,3063.5692236625,2607.7714020881
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1993,2811.37800460381,3035.74134076832,2597.41829941031
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1994,82585514.19713892,89491106.51595864,76292203.76652248
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1994,80835742.45109354,87277864.00005916,74730672.1055226
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1994,2899.50987103056,3141.95957045284,2678.55688802347
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1994,2884.72280956946,3114.6178338597797,2666.85587167934
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1995,85718748.31060448,92905205.99761042,79228798.97422957
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1995,83821821.71422909,90506862.07711266,77540117.64692588
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1995,2970.75650473063,3219.81772343025,2745.83419092659
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1995,2952.88347836863,3188.3847456530098,2731.59098225014
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1996,89552527.97405034,96976124.07590064,82909664.20649937
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1996,87393454.92900285,94294718.61994702,81022893.59030089
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1996,3063.9448996503,3317.9353779528096,2836.6663512931
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1996,3039.12845995895,3279.12156825143,2817.59065388306
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1997,94540527.31620649,102312727.33416487,87661118.53049521
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1997,91922977.81797916,99115971.14585978,85306797.09151295
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1997,3193.83243753631,3456.3981882577,2961.42756785128
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1997,3155.63399165324,3402.5630488487204,2928.5063975417897
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1998,100080666.6999152,108288018.62913232,92790939.68171091
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1998,96904946.84789476,104401353.10871316,90026716.25385445
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1998,3338.9694866891596,3612.78958163662,3095.76391179966
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1998,3284.32313352425,3538.39293389622,3051.2046747403
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,1999,105606525.33409028,114235014.57049008,97891925.39234637
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,1999,101880284.79381324,109698124.95896795,94735447.75751156
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,1999,3480.08797894755,3764.4255383273303,3225.8661263232098
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,1999,3409.31674609809,3670.9325577079803,3170.22227747442
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2000,110476796.05254804,119452724.84354009,102515257.43678944
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2000,106291113.49354416,114491344.6735863,98911155.33808295
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2000,3596.02858548028,3888.19578861215,3336.87986403243
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2000,3511.91103707883,3782.85073693941,3268.0735642413797
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2001,115010037.16663468,124239828.0659048,106849008.73641594
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2001,110450653.73026802,118866758.19289067,102975588.91566524
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2001,3697.4982408170004,3994.2300431353897,3435.1264599934602
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2001,3602.7634873422803,3877.28638819937,3358.9361339493703
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2002,119830879.1823418,129252766.1394118,111470120.89565416
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2002,114880075.80615644,123527177.0489087,107272742.23633958
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2002,3804.6167252330397,4103.76055981659,3539.16360471676
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2002,3698.93440662046,3977.35570883406,3453.9917767817096
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2003,124840521.03579742,134472098.04818434,116321159.96164252
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2003,119484970.8922666,128280785.68603766,111672179.42578983
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2003,3914.1583195002395,4216.13973531099,3647.04850813004
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2003,3797.2010563410404,4076.7297449859298,3548.91259137396
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2004,129994283.96150784,139861527.0830915,121295950.2767214
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2004,124244120.2506625,133179974.2142572,116198608.05928671
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2004,4024.62747032677,4330.1176543049805,3755.3267624262
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2004,3896.7530001014097,4177.0142766178,3644.41611924263
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2005,135181641.48833776,145335216.29993817,126308233.28894553
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2005,129028618.89960724,138075196.3423811,120776748.75000069
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2005,4132.38379116602,4442.76963581097,3861.13151303229
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2005,3993.3677755721596,4273.35458119162,3737.97674198074
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2006,140760036.54096225,151187403.79936704,131634151.10772096
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2006,134108169.68447256,143466831.3244562,125581925.76651213
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2006,4247.643942145321,4562.305293876339,3972.25674468648
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2006,4095.0537969935704,4380.82477555335,3834.70107118659
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2007,147015301.6863386,157793303.23029733,137650341.64432558
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2007,139685128.32022622,149412735.88905054,130837450.91570024
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2007,4378.52649657194,4699.52550007024,4099.61181753549
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2007,4207.71067980082,4500.7337005652,3941.19364141495
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2008,153743328.49995062,164876193.22375137,144051348.1950864
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2008,145625767.86613792,155813411.49731922,136403579.4684048
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2008,4518.05875704227,4845.22051064221,4233.2403072486095
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2008,4326.7893396381905,4629.48156578286,4052.78243116217
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2009,160778096.51492575,172297222.85183322,150830227.39218202
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2009,151881747.97257224,162394972.68787265,142230622.52929223
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2009,4661.9797557784605,4995.9925034784,4373.52774976121
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2009,4450.9383873202305,4759.03146686726,4168.10937534379
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2010,167860735.91491103,179619168.30962896,157537572.1074605
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2010,158280885.91779503,169207151.87569723,148306380.8446517
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2010,4806.06605154719,5142.72490415888,4510.5007613729795
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2010,4577.14358602908,4893.10775225465,4288.702302328759
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2011,175355271.52248767,187680965.38018516,164536404.76399064
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2011,165191090.54810506,176624055.33081347,154807212.3893456
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2011,4960.25142198385,5308.90669737853,4654.21956587163
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2011,4716.19475446499,5042.60514595332,4419.73571698994
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2012,183609804.0421044,196446680.6108314,172272412.13091904
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2012,172834277.39201894,184890109.02500552,161898952.9772379
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2012,5130.6739806611495,5489.3793828466705,4813.86921094451
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2012,4871.77790188343,5211.60247270737,4563.53770417645
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2013,192253917.3267865,205603565.43683267,180300970.8113384
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2013,180856310.5712396,193591461.35100752,169350501.60016894
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2013,5306.35775850956,5674.8184370075105,4976.44713114124
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2013,5033.38873404397,5387.8190785465695,4713.172043411891
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2014,200886830.21682948,214819433.7469863,188206442.94157267
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2014,188906736.02523732,202241834.28923187,176707335.60142896
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2014,5477.17148679046,5857.04337142205,5131.441228861
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2014,5192.00927583826,5558.51793157844,4856.71471994896
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2015,209049772.6395602,223473576.97324115,195816840.11664587
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2015,196532918.54319888,210432345.65479985,183855851.41300768
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2015,5630.54508343182,6019.03572635358,5274.12937335714
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2015,5335.30458330059,5712.63413055135,4991.158600714711
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2016,217613944.83101767,232861512.9223072,203580093.8458506
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2016,204552425.57325223,219073553.85567164,191397368.92609107
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2016,5790.70278396497,6196.44027042746,5417.26228578062
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2016,5486.00373696121,5875.45384393986,5133.191054716
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2017,227319394.37278324,243386775.7499712,212349995.85447347
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2017,213632699.3712976,228934695.0260286,199779209.573128
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2017,5977.95640894152,6400.49011198823,5584.29702911852
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2017,5662.2528754722,6067.826409633631,5295.07143426091
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2018,237451679.5580688,254246604.6289717,221640088.87297305
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2018,223095386.82543093,239246898.6257901,208434549.39991736
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2018,6173.94731044915,6610.62976585936,5762.8323923914895
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2018,5846.31500808557,6269.57264324052,5462.12116574964
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2019,247204498.54857463,264743474.81259623,230615536.63960183
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2019,232201835.50777367,249098472.4028926,216678784.19662917
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2019,6358.532407532761,6809.66557713328,5931.83527004193
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2019,6019.38385126592,6457.39650971357,5616.97874460368
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2020,259955918.27642497,279257831.65262544,242580619.98275048
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2020,243830834.6507068,261611302.01805663,227391196.01873755
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2020,6621.53193399607,7113.185429154551,6178.95269488086
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2020,6257.77588586748,6714.10119062333,5835.862167076
+Prevalence,Global,Male,All ages,Diabetes mellitus,Number,2021,270841401.0066956,291091941.75564265,252687115.77830696
+Prevalence,Global,Female,All ages,Diabetes mellitus,Number,2021,254812712.3248587,273986721.78207266,237401628.5128228
+Prevalence,Global,Male,All ages,Diabetes mellitus,Rate,2021,6840.480542740481,7351.936433377081,6381.96853382836
+Prevalence,Global,Female,All ages,Diabetes mellitus,Rate,2021,6480.54892939757,6968.1937777511,6037.73985787099
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1990,3996614.10596988,4330143.621356444,3691782.525232556
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1990,3783657.7506004632,4083118.800278493,3501537.804200706
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1990,148.80850813096,161.22702747917,137.45851747438
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1990,142.8938304308,154.20329319776,132.23927274106998
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1991,4170010.2321013766,4509538.453382831,3848904.48714406
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1991,3934677.58674308,4241339.759495234,3644959.398056195
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1991,152.82766457580001,165.27111248789,141.05938623779
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1991,146.38244320268,157.7912453461,135.6040108241
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1992,4352240.252480988,4701319.260908484,4016956.180507176
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1992,4093480.1868885984,4409682.868423551,3793752.547292191
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1992,157.11255913408,169.71404553474,145.00905943535
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1992,150.10564466877,161.70062136118,139.11479861295
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1993,4534684.451408044,4894152.129192945,4189589.322441663
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1993,4252901.903667605,4582364.706614072,3941085.5813805694
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1993,161.36465684262,174.15614853148,149.08460568131
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1993,153.79759664964,165.71195264147002,142.52138994416
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1994,4711644.633602683,5084887.181734033,4357478.32090193
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1994,4411054.246779535,4752765.463414067,4088918.024250971
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1994,165.42199024526,178.52623089952,152.98750061779998
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1994,157.41389160409,169.60827630351,145.91806462534
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1995,4871495.986129169,5259544.153649182,4508999.290399142
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1995,4556935.213431286,4913233.833310779,4228505.777027468
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1995,168.83154121805998,182.28013490997,156.26848543379
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1995,160.53216726323,173.08389050774,148.9622223881
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1996,5050103.420057845,5447977.832503899,4678244.720546544
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1996,4720508.94205705,5085266.453822847,4384903.632023022
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1996,172.78393995841,186.39679159191,160.06118838976
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1996,164.15683626365998,176.84136665431,152.4860807149
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1997,5267551.046387947,5678116.002764134,4885479.641035353
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1997,4915377.193189245,5290889.24778794,4567946.481263613
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1997,177.95199451408,191.82197929852998,165.04459826285
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1997,168.74052299893,181.63151752386,156.81353596781
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1998,5501822.231956516,5925040.941157601,5109849.170184058
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1998,5123452.134952954,5513203.686531447,4763010.283845924
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1998,183.55609689105,197.67585051395,170.47878499837
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1998,173.6451328614,186.85467560214,161.42896074235
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,1999,5736434.51030959,6169547.704506062,5335076.869766019
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,1999,5333267.628598348,5738081.043155896,4960026.987793409
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,1999,189.0346900269,203.30721737195,175.80861431145
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,1999,178.47220072462,192.01885654806,165.98209462021998
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2000,5952198.271981262,6394622.160936591,5541797.973589785
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2000,5528922.332012156,5941984.345145924,5145559.327349748
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2000,193.74453185906998,208.14546498194997,180.38596918131
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2000,182.67833239064,196.3261058991,170.01182883234
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2001,6162292.557787839,6615682.632973597,5744053.983669985
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2001,5723454.995830671,6149070.053934392,5332931.821593488
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2001,198.11371644726,212.68991385318,184.66761704463002
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2001,186.69201117435,200.5750470751,173.95362904996998
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2002,6391272.854245513,6856978.642173957,5969321.566598517
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2002,5935001.378822001,6375086.19618769,5535121.20573011
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2002,202.92218301919,217.70828858631003,189.52527783774
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2002,191.09650345728,205.26645295776999,178.2210720964
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2003,6632910.077306404,7112503.2245727405,6202950.863547116
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2003,6157688.725603651,6611260.055214644,5745292.540026831
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2003,207.96340760337998,223.00022010442,194.48278112394
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2003,195.68973368679,210.10411165468997,182.58389100373
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2004,6883304.053557252,7377851.219166326,6440701.017913789
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2004,6388174.644736599,6853686.929685943,5963845.149294937
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2004,213.10732854039,228.41852567480998,199.40432344342
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2004,200.35667411727002,214.95685309798003,187.04813902476002
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2005,7139351.825760641,7653560.218726637,6683331.953622486
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2005,6622322.341486564,7106596.01307345,6185965.550746085
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2005,218.24370113711,233.96259909527998,204.30357504213
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2005,204.95738746549,219.94540245909997,191.45237468882
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2006,7409311.539179301,7948932.40670138,6937382.45430097
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2006,6866321.869069963,7360848.584184853,6413920.820039939
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2006,223.58702120472,239.87088532775002,209.34585753522003
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2006,209.66625305132,224.76685063021,195.85198179585998
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2007,7703438.568272937,8270561.870847784,7213974.409583472
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2007,7128623.12833778,7641643.567738941,6658145.646155313
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2007,229.42992667430002,246.32044336654002,214.85231629387002
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2007,214.73426720572,230.18789213905,200.56215632899
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2008,8015274.328471803,8598428.64949631,7515858.861228529
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2008,7406465.870816739,7941924.945904453,6919327.227866102
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2008,235.54505241415,252.68222195847,220.86871850623
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2008,220.05870282312,235.96810300587,205.58498489442
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2009,8334433.36199534,8941470.253791645,7820240.877095764
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2009,7694038.49928262,8252516.650111114,7186518.071013641
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2009,241.66823996389,259.27010092573,226.75852895762003
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2009,225.47601517044,241.84237829954,210.60298278382
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2010,8648373.936478738,9268624.119353143,8109900.116437636
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2010,7985490.003967553,8568320.248298723,7468803.698149079
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2010,247.61392919345,265.37247964381,232.19673986659
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2010,230.92323587285,247.77743591801,215.98177659964998
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2011,8973336.066823533,9609492.184013106,8413168.777783722
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2011,8291397.6325195,8893389.455208063,7754521.443145675
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2011,253.82757301191998,271.82243713831,237.98219483832
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2011,236.71885627684,253.90568316305,221.39107643278
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2012,9326116.798924418,9995429.030972404,8742319.58232617
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2012,8621794.852092491,9252259.43154382,8052708.512108181
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2012,260.60299476097003,279.30582423036003,244.28974174701
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2012,243.02742643882002,260.79868948015,226.98626668027
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2013,9696650.383918226,10400294.4348188,9078809.622909416
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2013,8968398.884747008,9618973.2357051,8367584.1910119485
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2013,267.63509795641,287.05622144061005,250.58221205797
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2013,249.59835665295003,267.70440779614,232.87716013433
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2014,10069311.83891316,10803255.375858646,9419441.092057668
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2014,9314149.002328634,9982374.8464706,8678367.36530543
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2014,274.53938934756,294.55033087685,256.82068911752
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2014,255.99483128102,274.36069188578,238.52068384568997
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2015,10427834.579750355,11189446.682009464,9747651.068800503
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2015,9647818.66539807,10334901.970123556,8978301.873235807
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2015,280.86322210494,301.37647702845004,262.54316427827
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2015,261.91058233858,280.56292176337,243.73512330455
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2016,10792026.122574706,11578486.666885296,10084545.88841437
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2016,9977430.55454036,10699028.703469465,9261351.7716577
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2016,287.17560246951,308.10330205675,268.3495673791
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2016,267.59018454111003,286.94312122966,248.38527475897
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2017,11176520.70364863,11985910.32951186,10426997.427694531
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2017,10318698.409006502,11070356.662834914,9562086.489422828
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2017,293.91576444408,315.2007758467,274.20509486614003
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2017,273.49314926728,293.41556339975,253.43944012122
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2018,11560256.526987793,12408663.972724264,10758878.601908673
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2018,10662592.740667576,11455552.018309902,9869235.778449189
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2018,300.57658394218,322.63590513763,279.74007061701
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2018,279.41804109847,300.19789581285,258.62776488081
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2019,11917808.674388409,12799924.578364585,11078258.148002014
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2019,10993396.430523664,11824094.917620825,10165939.45665302
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2019,306.54689994641,329.23646504561,284.95219086493
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2019,284.98255752264004,306.51681046069,263.53233455071
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2020,12275082.173852997,13209641.839942608,11414958.658384642
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2020,11339926.0086435,12211229.905015688,10494391.471168306
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2020,312.66781362586,336.4726829832,290.758963223
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2020,291.03257439144,313.39407973506,269.33242458529
+Incidence,Global,Male,All ages,Diabetes mellitus,Number,2021,12694831.608195238,13651143.202137876,11787024.978711072
+Incidence,Global,Female,All ages,Diabetes mellitus,Number,2021,11747348.427408371,12661268.553274956,10866923.973551655
+Incidence,Global,Male,All ages,Diabetes mellitus,Rate,2021,320.62582857145,344.77882300601,297.69789524044995
+Incidence,Global,Female,All ages,Diabetes mellitus,Rate,2021,298.76557405599,322.0089359715,276.37409405564

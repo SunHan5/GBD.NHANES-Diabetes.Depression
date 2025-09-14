@@ -1,0 +1,121 @@
+measure,location,sex,age,cause,metric,year,val,upper,lower
+DALYs (Disability-Adjusted Life Years),Global,Male,<5 years,Depressive disorders,Rate,2021,0.2416586358979854,0.4738668437781331,0.10181493116779472
+DALYs (Disability-Adjusted Life Years),Global,Female,<5 years,Depressive disorders,Rate,2021,0.29230359583599264,0.5680990712814488,0.12577518091410395
+DALYs (Disability-Adjusted Life Years),Global,Male,5-9 years,Depressive disorders,Rate,2021,20.282781924286915,36.51696868824864,9.491313536506656
+DALYs (Disability-Adjusted Life Years),Global,Female,5-9 years,Depressive disorders,Rate,2021,30.004525811378738,53.5894126651256,14.07081890129402
+DALYs (Disability-Adjusted Life Years),Global,Male,10-14 years,Depressive disorders,Rate,2021,180.8115727847259,278.61027885774274,105.46860132136871
+DALYs (Disability-Adjusted Life Years),Global,Female,10-14 years,Depressive disorders,Rate,2021,312.17247478208117,476.3979544351298,183.84067294241515
+DALYs (Disability-Adjusted Life Years),Global,Male,15-19 years,Depressive disorders,Rate,2021,486.35605748958085,741.643915554716,303.6226350240072
+DALYs (Disability-Adjusted Life Years),Global,Female,15-19 years,Depressive disorders,Rate,2021,797.3570937709642,1202.0197743356755,501.50929677750577
+DALYs (Disability-Adjusted Life Years),Global,Male,20-24 years,Depressive disorders,Rate,2021,681.9348446355314,1024.5276577109369,425.3677744575995
+DALYs (Disability-Adjusted Life Years),Global,Female,20-24 years,Depressive disorders,Rate,2021,1035.053556547535,1549.8319062406333,654.0676057181865
+DALYs (Disability-Adjusted Life Years),Global,Male,25-29 years,Depressive disorders,Rate,2021,702.596214869824,1045.0208856645322,456.6634644353419
+DALYs (Disability-Adjusted Life Years),Global,Female,25-29 years,Depressive disorders,Rate,2021,1054.3752378812435,1534.7433678148666,679.7091009335217
+DALYs (Disability-Adjusted Life Years),Global,Male,30-34 years,Depressive disorders,Rate,2021,714.1133285740685,1063.2021479632374,455.40394465670136
+DALYs (Disability-Adjusted Life Years),Global,Female,30-34 years,Depressive disorders,Rate,2021,1072.4474007135275,1586.1852415791473,683.2338830426103
+DALYs (Disability-Adjusted Life Years),Global,Male,35-39 years,Depressive disorders,Rate,2021,772.7171923141203,1091.2758689786583,504.4550145571001
+DALYs (Disability-Adjusted Life Years),Global,Female,35-39 years,Depressive disorders,Rate,2021,1177.8070951420827,1680.19382012121,760.3195549073853
+DALYs (Disability-Adjusted Life Years),Global,Male,40-44 years,Depressive disorders,Rate,2021,813.0449468661744,1181.150819394968,516.8879962829957
+DALYs (Disability-Adjusted Life Years),Global,Female,40-44 years,Depressive disorders,Rate,2021,1248.3683808418168,1794.8660761338588,786.5351940557057
+DALYs (Disability-Adjusted Life Years),Global,Male,45-49 years,Depressive disorders,Rate,2021,813.6600050103061,1128.2825592416025,538.5732026486928
+DALYs (Disability-Adjusted Life Years),Global,Female,45-49 years,Depressive disorders,Rate,2021,1246.6882979382397,1724.1687858401342,823.3902402197641
+DALYs (Disability-Adjusted Life Years),Global,Male,50-54 years,Depressive disorders,Rate,2021,814.5213432178155,1121.4316437477153,548.3308656179693
+DALYs (Disability-Adjusted Life Years),Global,Female,50-54 years,Depressive disorders,Rate,2021,1245.59816821393,1702.8837683079132,839.2043107679874
+DALYs (Disability-Adjusted Life Years),Global,Male,55-59 years,Depressive disorders,Rate,2021,820.8190845449507,1134.9151129086297,544.7624987036933
+DALYs (Disability-Adjusted Life Years),Global,Female,55-59 years,Depressive disorders,Rate,2021,1248.8323923333858,1706.5122514398429,828.7208101134921
+DALYs (Disability-Adjusted Life Years),Global,Male,60-64 years,Depressive disorders,Rate,2021,829.8533899275034,1161.7370516334522,559.7987060963587
+DALYs (Disability-Adjusted Life Years),Global,Female,60-64 years,Depressive disorders,Rate,2021,1236.6767163423117,1695.7392950441026,830.8203197188037
+DALYs (Disability-Adjusted Life Years),Global,Male,65-69 years,Depressive disorders,Rate,2021,818.2216755683138,1110.997774251821,559.1772343668455
+DALYs (Disability-Adjusted Life Years),Global,Female,65-69 years,Depressive disorders,Rate,2021,1190.2502063162501,1609.4385332105546,814.2947639731965
+DALYs (Disability-Adjusted Life Years),Global,Male,70-74 years,Depressive disorders,Rate,2021,794.8833049939913,1083.1405448498442,539.6980278911205
+DALYs (Disability-Adjusted Life Years),Global,Female,70-74 years,Depressive disorders,Rate,2021,1128.0464442620373,1526.9838552983622,771.5668809849578
+DALYs (Disability-Adjusted Life Years),Global,Male,75-79 years,Depressive disorders,Rate,2021,776.8213456417935,1096.2887461606554,527.093503731778
+DALYs (Disability-Adjusted Life Years),Global,Female,75-79 years,Depressive disorders,Rate,2021,1070.9670524518615,1499.0377993494737,728.6614240122431
+DALYs (Disability-Adjusted Life Years),Global,Male,80-84 years,Depressive disorders,Rate,2021,739.067534905313,1050.8242166464306,502.62983432463085
+DALYs (Disability-Adjusted Life Years),Global,Female,80-84 years,Depressive disorders,Rate,2021,1006.2988595714322,1432.5008828619389,680.5708321203081
+DALYs (Disability-Adjusted Life Years),Global,Male,85-89 years,Depressive disorders,Rate,2021,695.9648818423522,963.2644669777825,492.3906201433984
+DALYs (Disability-Adjusted Life Years),Global,Female,85-89 years,Depressive disorders,Rate,2021,947.6123969855556,1318.7998030353733,669.9731574059946
+DALYs (Disability-Adjusted Life Years),Global,Male,90-94 years,Depressive disorders,Rate,2021,664.6221503935288,957.2961651989821,455.11195741181706
+DALYs (Disability-Adjusted Life Years),Global,Female,90-94 years,Depressive disorders,Rate,2021,905.6815660573747,1294.6692772717001,621.559209729276
+DALYs (Disability-Adjusted Life Years),Global,Male,95+ years,Depressive disorders,Rate,2021,634.2328051343902,956.062287130428,382.37719079893435
+DALYs (Disability-Adjusted Life Years),Global,Female,95+ years,Depressive disorders,Rate,2021,868.3717090449409,1308.0080909066132,521.8088385817899
+Prevalence,Global,Male,95+ years,Depressive disorders,Rate,2021,4448.3038378582205,5879.49876424798,3159.4850405801
+Prevalence,Global,Female,95+ years,Depressive disorders,Rate,2021,5969.46954955036,7887.09102040212,4262.192798411
+Prevalence,Global,Male,5-9 years,Depressive disorders,Rate,2021,106.15153748507001,165.1634954917,64.35583847730001
+Prevalence,Global,Female,5-9 years,Depressive disorders,Rate,2021,155.34775730861,238.69176429476,92.26920604898001
+Prevalence,Global,Male,10-14 years,Depressive disorders,Rate,2021,941.8916186507,1319.13354431537,623.0081796465699
+Prevalence,Global,Female,10-14 years,Depressive disorders,Rate,2021,1608.7925768016,2250.10096584213,1075.5414163794699
+Prevalence,Global,Male,15-19 years,Depressive disorders,Rate,2021,2575.4495335432703,3392.18994097829,1892.9393922394102
+Prevalence,Global,Female,15-19 years,Depressive disorders,Rate,2021,4228.78388586219,5544.86186486212,3125.1521012258104
+Prevalence,Global,Male,20-24 years,Depressive disorders,Rate,2021,3707.0495560620197,5072.44539857913,2764.25492443417
+Prevalence,Global,Female,20-24 years,Depressive disorders,Rate,2021,5691.25107409572,7856.2711798539,4291.75475326612
+Prevalence,Global,Male,25-29 years,Depressive disorders,Rate,2021,3962.5360965073,4912.0260664383295,3185.0630072009203
+Prevalence,Global,Female,25-29 years,Depressive disorders,Rate,2021,6014.01103040774,7611.318845485999,4873.24468872143
+Prevalence,Global,Male,30-34 years,Depressive disorders,Rate,2021,4138.19769769926,5129.846223567501,3235.08808782524
+Prevalence,Global,Female,30-34 years,Depressive disorders,Rate,2021,6268.904870808869,7886.52482163311,4912.84006114207
+Prevalence,Global,Male,35-39 years,Depressive disorders,Rate,2021,4535.31774347325,5442.48620710934,3692.15622146951
+Prevalence,Global,Female,35-39 years,Depressive disorders,Rate,2021,6938.635731826739,8327.54653336567,5617.95282808369
+Prevalence,Global,Male,40-44 years,Depressive disorders,Rate,2021,4836.6854938557,5948.80020316074,3799.31551504197
+Prevalence,Global,Female,40-44 years,Depressive disorders,Rate,2021,7425.12163293894,9160.604806376881,5853.39036400762
+Prevalence,Global,Male,45-49 years,Depressive disorders,Rate,2021,4933.20979249731,5870.8509656572,4168.30274253472
+Prevalence,Global,Female,45-49 years,Depressive disorders,Rate,2021,7529.4890823864,8921.83757032848,6347.01169624619
+Prevalence,Global,Male,50-54 years,Depressive disorders,Rate,2021,5017.23610629812,5826.24888558191,4359.59751158205
+Prevalence,Global,Female,50-54 years,Depressive disorders,Rate,2021,7605.668624518599,8818.268238590219,6552.291415497711
+Prevalence,Global,Male,55-59 years,Depressive disorders,Rate,2021,5124.26688088405,6076.49920086545,4288.43377196846
+Prevalence,Global,Female,55-59 years,Depressive disorders,Rate,2021,7682.10274258633,9063.91151821347,6398.22915133887
+Prevalence,Global,Male,60-64 years,Depressive disorders,Rate,2021,5211.182546451,6289.84640268453,4297.93420533175
+Prevalence,Global,Female,60-64 years,Depressive disorders,Rate,2021,7629.9288963145,9173.13941525637,6220.60764799986
+Prevalence,Global,Male,65-69 years,Depressive disorders,Rate,2021,5207.791910421191,6268.00730278988,4378.02447471097
+Prevalence,Global,Female,65-69 years,Depressive disorders,Rate,2021,7449.52118498873,8887.487979577061,6279.5079799451105
+Prevalence,Global,Male,70-74 years,Depressive disorders,Rate,2021,5077.57948516588,6042.92946135001,4181.8984699536
+Prevalence,Global,Female,70-74 years,Depressive disorders,Rate,2021,7087.205805502519,8333.70387673362,5934.7431345531995
+Prevalence,Global,Male,75-79 years,Depressive disorders,Rate,2021,4981.23722237951,6088.20447017765,4040.24037667833
+Prevalence,Global,Female,75-79 years,Depressive disorders,Rate,2021,6774.959099643869,8262.56684947248,5474.99027757405
+Prevalence,Global,Male,80-84 years,Depressive disorders,Rate,2021,4778.18931603588,5871.38421256675,3837.9315422635405
+Prevalence,Global,Female,80-84 years,Depressive disorders,Rate,2021,6419.494693795639,7920.73885387676,5159.84219436515
+Prevalence,Global,Male,85-89 years,Depressive disorders,Rate,2021,4597.67498062103,5518.42076812826,3866.26034669962
+Prevalence,Global,Female,85-89 years,Depressive disorders,Rate,2021,6176.73240859387,7436.69876145344,5190.58119530686
+Prevalence,Global,Male,90-94 years,Depressive disorders,Rate,2021,4507.95346797212,5531.77083581286,3566.87144801087
+Prevalence,Global,Female,90-94 years,Depressive disorders,Rate,2021,6048.48599234653,7399.251223613711,4807.64242849314
+Prevalence,Global,Male,<5 years,Depressive disorders,Rate,2021,1.27261462235,2.08291577847,0.6585409317200001
+Prevalence,Global,Female,<5 years,Depressive disorders,Rate,2021,1.53218430342,2.44082963982,0.7972312514000001
+Incidence,Global,Male,80-84 years,Depressive disorders,Rate,2021,5182.69929516734,6734.930560829,3841.2356155293
+Incidence,Global,Female,80-84 years,Depressive disorders,Rate,2021,7309.93456304794,9442.0222818732,5393.23121475115
+Incidence,Global,Male,85-89 years,Depressive disorders,Rate,2021,5017.334864048,6339.6571402902,3994.69785667532
+Incidence,Global,Female,85-89 years,Depressive disorders,Rate,2021,7113.1338746416195,8939.982208629519,5649.33586537329
+Incidence,Global,Male,90-94 years,Depressive disorders,Rate,2021,4880.6847662665205,6504.312768618679,3646.7225402796803
+Incidence,Global,Female,90-94 years,Depressive disorders,Rate,2021,6980.72162792095,9231.288033652529,5251.22964766617
+Incidence,Global,Male,95+ years,Depressive disorders,Rate,2021,4720.133273480849,6863.669737364899,3004.86938561917
+Incidence,Global,Female,95+ years,Depressive disorders,Rate,2021,6858.32004112075,9808.56519485548,4369.79308716256
+Incidence,Global,Male,<5 years,Depressive disorders,Rate,2021,3.19862784561,5.46740083982,1.5934675257500002
+Incidence,Global,Female,<5 years,Depressive disorders,Rate,2021,3.8658654099699996,6.43673790677,1.9559905106700002
+Incidence,Global,Male,5-9 years,Depressive disorders,Rate,2021,183.97816393655998,298.34603753846,96.23797397127001
+Incidence,Global,Female,5-9 years,Depressive disorders,Rate,2021,275.48468315711,439.70692213289,143.44423708534
+Incidence,Global,Male,10-14 years,Depressive disorders,Rate,2021,1465.4490863363199,2151.8652850243802,915.4107519387901
+Incidence,Global,Female,10-14 years,Depressive disorders,Rate,2021,2597.25495814225,3803.4271729193,1669.85078392724
+Incidence,Global,Male,15-19 years,Depressive disorders,Rate,2021,3400.62189198465,4657.67010669186,2297.897622381
+Incidence,Global,Female,15-19 years,Depressive disorders,Rate,2021,5583.93775158636,7512.47043316736,3839.3041414217196
+Incidence,Global,Male,20-24 years,Depressive disorders,Rate,2021,4288.82917670508,6069.29448924921,3128.67748180755
+Incidence,Global,Female,20-24 years,Depressive disorders,Rate,2021,6646.48016471832,9596.21777377558,4862.937638704199
+Incidence,Global,Male,25-29 years,Depressive disorders,Rate,2021,4253.312193952271,5842.99592841947,3195.81748291834
+Incidence,Global,Female,25-29 years,Depressive disorders,Rate,2021,6564.92267625048,9161.478895955199,4779.904742608121
+Incidence,Global,Male,30-34 years,Depressive disorders,Rate,2021,4281.98291352701,5680.0798902063,3170.5531392264397
+Incidence,Global,Female,30-34 years,Depressive disorders,Rate,2021,6675.663112265701,9012.37766323012,4884.11639156153
+Incidence,Global,Male,35-39 years,Depressive disorders,Rate,2021,4619.94989665075,6022.41111255093,3493.1494686296
+Incidence,Global,Female,35-39 years,Depressive disorders,Rate,2021,7358.972491191649,9589.13441588307,5544.23675131043
+Incidence,Global,Male,40-44 years,Depressive disorders,Rate,2021,4821.80293336622,6274.63278365867,3644.1954281514804
+Incidence,Global,Female,40-44 years,Depressive disorders,Rate,2021,7742.0171289358295,10057.21329383554,5848.89343041317
+Incidence,Global,Male,45-49 years,Depressive disorders,Rate,2021,4791.25871335037,5755.204792725091,3886.4095828268696
+Incidence,Global,Female,45-49 years,Depressive disorders,Rate,2021,7663.93939910796,9203.109191156369,6224.60842448314
+Incidence,Global,Male,50-54 years,Depressive disorders,Rate,2021,4788.55369598795,5811.21627573809,3882.4853211685704
+Incidence,Global,Female,50-54 years,Depressive disorders,Rate,2021,7645.84889714308,9279.62173660227,6233.30984003118
+Incidence,Global,Male,55-59 years,Depressive disorders,Rate,2021,4867.56834197545,6213.181402163899,3747.31158153014
+Incidence,Global,Female,55-59 years,Depressive disorders,Rate,2021,7736.27514791954,9845.22248712528,5918.60699180303
+Incidence,Global,Male,60-64 years,Depressive disorders,Rate,2021,5041.27878291721,6498.11652943605,3925.49183671621
+Incidence,Global,Female,60-64 years,Depressive disorders,Rate,2021,7829.811864797361,10055.17135389744,6056.8533076146205
+Incidence,Global,Male,65-69 years,Depressive disorders,Rate,2021,5077.85475700248,6304.654986150381,4142.95945436428
+Incidence,Global,Female,65-69 years,Depressive disorders,Rate,2021,7674.037650753029,9495.77065935142,6320.8123029303
+Incidence,Global,Male,70-74 years,Depressive disorders,Rate,2021,5148.53168274418,6513.31692339647,4047.7811733334097
+Incidence,Global,Female,70-74 years,Depressive disorders,Rate,2021,7550.9158733645,9419.89499126935,5949.54298580252
+Incidence,Global,Male,75-79 years,Depressive disorders,Rate,2021,5258.58587925291,7024.62709026174,3793.27907708117
+Incidence,Global,Female,75-79 years,Depressive disorders,Rate,2021,7463.87925063389,9855.14169810696,5416.12062702692

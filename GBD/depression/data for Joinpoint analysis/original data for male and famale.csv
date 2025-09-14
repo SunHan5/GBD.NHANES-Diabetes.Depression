@@ -1,0 +1,385 @@
+measure,location,sex,age,cause,metric,year,val,upper,lower
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1990,11464941.632918563,15605994.779278867,8009456.395099765
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1990,18209724.1673283,24659287.891546935,12739285.929869149
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1990,426.88155898133937,581.0680589690302,298.22125066177693
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1990,687.7094623436969,931.2840470203728,481.1125856146523
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1996,13405063.764042823,18347430.973659053,9303641.548992736
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1996,20844141.385789596,28271683.634900115,14560747.00272192
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1996,458.64005939874244,627.7379190201996,318.3142421224675
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1996,724.8600408397216,983.1546128435124,506.3534866562249
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1995,13153491.668324448,18008491.92398612,9122976.168420065
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1995,20484666.44480003,27799634.33208093,14303028.037993938
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1995,455.8608437911699,624.1206921234576,316.17518138075326
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1995,721.6358684134184,979.3282852257116,503.8684953427358
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1994,12872884.499900226,17614746.766485162,8918023.09354303
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1994,20101558.052801535,27251181.46290321,14065477.232470032
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1994,451.956448282188,618.439354911674,313.104498303195
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1994,717.3488022069495,972.4918998710839,501.94384030720875
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1993,12563188.272008853,17179048.442897134,8715282.75017986
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1993,19671834.180512175,26632776.23765627,13785921.134719662
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1993,447.0552661569582,611.3085235754904,310.1293210892712
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1993,711.3921005429297,963.1204928397186,498.53995839710984
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1992,12219193.990263108,16686696.27619613,8514946.861771032
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1992,19207364.322748773,25970998.772813324,13450232.646205518
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1992,441.10359883550416,602.3770296118062,307.3830980679449
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1992,704.3233806991333,952.3420990216916,493.2125600046716
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1991,11851036.537036367,16155901.026649661,8275126.47571812
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1991,18718029.262999162,25296800.08289142,13121481.176663704
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1991,434.33136514034345,592.1013344316119,303.2770144345915
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1991,696.3698537051557,941.1209227968214,488.16057497306167
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2001,14604582.79115359,19995848.782027412,10164934.770480078
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2001,22703153.441824436,30695852.705971558,15957905.716630973
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2001,469.5278821614246,642.8535936221595,326.7960723933524
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2001,740.5487383305491,1001.2606861701622,520.5271142236203
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2000,14332546.988918431,19608979.36977252,9991678.427237328
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2000,22296022.909722082,30175901.787526235,15657385.525086824
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2000,466.52555574090906,638.2738535633772,325.22993538101815
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2000,736.6716404224265,997.0267415427619,517.3277730380588
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1999,14089213.946973117,19288474.88286327,9814774.892673071
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1999,21918049.39548094,29715576.626509987,15380668.547906049
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1999,464.28668999919984,635.6197153512063,323.4296366821387
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1999,733.464506867536,994.4005674675325,514.697921709625
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1998,13858976.602387877,18968598.69246299,9637130.390443986
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1998,21555598.194096774,29253029.096451137,15112804.562641686
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1998,462.37401805948804,632.8452270336408,321.5214823600351
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1998,730.5669329445957,991.4499033567104,512.206396598351
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,1997,13634941.330209706,18683956.686934747,9484690.095902195
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,1997,21198976.791888025,28745205.899902515,14845592.174364408
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,1997,460.6248678799489,631.1941409917051,320.41825604540526
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,1997,727.7420003213371,986.7973273714156,509.63596266876914
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2003,15198777.127379129,20865506.37633986,10578819.926771818
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2003,23578638.58854134,31846098.017578725,16609177.369925888
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2003,476.53133330244947,654.2018144102217,331.680576813642
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2003,749.3229540660811,1012.0606477087681,527.8353033278468
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2002,14897766.967214108,20422520.11538293,10370693.228970442
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2002,23136456.086796734,31270151.078854732,16276542.070320945
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2002,473.00239937186177,648.412680709465,329.2683253300904
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2002,744.9527941739897,1006.8433269574607,524.0757464880539
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2007,15981989.253348349,21818549.183415223,11163902.71854603
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2007,24801244.52141555,33609133.60322763,17518367.412978977
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2007,475.9882992520935,649.8173633664628,332.49221882083594
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2007,747.0835492657176,1012.4020509682016,527.7027164071612
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2006,15947271.829686899,21815457.13565813,11114614.160375245
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2006,24719949.775870517,33446018.64026534,17427428.6870211
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2006,481.2327010259196,658.3139406932677,335.4000515186126
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2006,754.8348801518969,1021.2893513451218,532.1544405872502
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2005,15774951.664714374,21621051.64577594,10962780.72584646
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2005,24444294.06802088,32987236.662471894,17207827.98728422
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2005,482.2263870151113,660.9365176015854,335.12255716693204
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2005,756.5380228071385,1020.9375952135312,532.5732101765441
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2004,15498290.05601552,21240845.328347612,10763214.506802566
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2004,24023104.936942298,32407332.61183877,16887718.38033797
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2004,479.82758935001897,657.6172966708508,333.22948865908495
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2004,753.4530088499845,1016.413254210264,529.6610184102369
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2010,16154654.475433925,21941782.236777335,11278309.377117787
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2010,25123664.77074267,34102959.35175855,17736475.81997582
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2010,462.5282739628525,628.2210913937114,322.9123208639365
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2010,726.522475510237,986.1844072731659,512.9008222782206
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2009,15995103.432254147,21759311.45164089,11172127.407279834
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2009,24869685.450242024,33728347.062164105,17550515.149003543
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2009,463.7997961732851,630.940853798521,323.95104140868517
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2009,728.8132980340177,988.418929093153,514.3229034212324
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2013,17035199.753868047,23287318.64206405,11855777.489907049
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2013,26422658.820493564,35846621.98319037,18671924.166933842
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2013,470.1847725060808,642.7481201392618,327.22868663215553
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2013,735.3656215284383,997.6427290473322,519.655921587254
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2008,15967210.54152424,21750009.1226137,11153841.885151295
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2008,24807280.21239679,33628173.1050917,17532696.304099206
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2008,469.22878616287153,639.1680220596096,327.7782099266111
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2008,737.0665036910311,999.1502399243446,520.926238366157
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2012,16722702.317845646,22808880.87049261,11648858.08149546
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2012,25972217.36490564,35227394.92417155,18336602.598542362
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2012,467.28841151008487,637.3566608861531,325.50817956016084
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2012,732.0936363466008,992.9745807495947,516.8642278786878
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2011,16426376.912323626,22354645.73073069,11457198.605401162
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2011,25536285.322742287,34638869.15966862,18013930.10655911
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2011,464.6507557484361,632.3429133955767,324.0882648178876
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2011,729.0592639593194,988.9374329413691,514.2965180141649
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2017,18308464.379718166,25116934.200313658,12757385.405902162
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2017,28182153.981269162,38291214.07387209,19796614.6747667
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2017,481.46882618000575,660.5152991455647,335.48872527561497
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2017,746.957197503265,1014.893963485788,524.7016898475479
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2016,17988197.75563856,24669670.906651717,12508503.516087405
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2016,27762899.487324163,37769980.97862768,19605415.160225622
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2016,478.6655878279051,656.4594567208353,332.85103208844856
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2016,744.5884345272449,1012.9738438105333,525.8083864430006
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2015,17671567.364079453,24213691.66650808,12265674.736442441
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2015,27330191.999154244,37161612.51963593,19275967.460981585
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2015,475.96586918996115,652.1713984337111,330.3635957611214
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2015,741.9362604312113,1008.8311060992745,523.2871841748107
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2014,17353127.636516143,23758364.56238874,12060208.909400038
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2014,26877928.372554068,36538398.0652292,18969843.717174284
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2014,473.132339211948,647.7708708601406,328.82111929390396
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2014,738.7267196600847,1004.2400057856935,521.376879475663
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2019,18945525.782431193,26004922.917278234,13201133.942680113
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2019,29036947.188480914,39430100.343811184,20291951.25704099
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2019,487.31208522754724,668.8921362505611,339.5562721696115
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2019,752.7267414324655,1022.149152026778,526.0296217736777
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2018,18626714.234736323,25554347.08411528,12998888.627598405
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2018,28599940.536643367,38872392.269017085,20009582.895600557
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2018,484.3105446383335,664.4349399586997,337.98225234942214
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2018,749.474312171987,1018.6685325787224,524.3601243965612
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2021,22210938.94427237,30314533.581247196,15498042.124582835
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2021,34119422.2048446,46219577.34777172,23794824.66609838
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2021,560.9685045180229,765.6361854355054,391.4248531049374
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2021,867.7455022706042,1175.4838672116334,605.1641776745187
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Number,2020,21709632.348247524,29519825.90247349,15195866.407544803
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Number,2020,33596517.704229824,45701001.150081426,23387694.286157686
+DALYs (Disability-Adjusted Life Years),Global,Male,All ages,Depressive disorders,Rate,2020,552.9823087788943,751.9215996128337,387.06529687584
+DALYs (Disability-Adjusted Life Years),Global,Female,All ages,Depressive disorders,Rate,2020,862.2349943550919,1172.889488594272,600.2315069774307
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1990,68651829.19788164,77334211.75465079,61818421.069741055
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1990,107675384.5396859,121555309.6668267,97003874.92921118
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1990,2556.15779070059,2879.43453472379,2301.7251029212803
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1990,4066.4746005486895,4590.66462994424,3663.45377117322
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1991,70792711.88551354,79637558.43415943,63760748.10248798
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1991,110555009.28433163,124769023.9993385,99660439.81266716
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1991,2594.49838831661,2918.65520480474,2336.78232947618
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1991,4112.99579458861,4641.802070536611,3707.68337400379
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1992,72849797.009853,81812100.9227607,65638045.57193216
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1992,113359770.3449568,127874237.09329316,102276905.99271482
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1992,2629.82220112786,2953.35454810519,2369.4834655525897
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1992,4156.83981117983,4689.07724456499,3750.4373315248895
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1993,74784303.21219902,83843428.39863375,67409804.62982541
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1993,116039201.32394852,130725819.17392696,104669296.67365824
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1993,2661.16497285814,2983.52976861577,2398.7468386125197
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1993,4196.32304835838,4727.43488197264,3785.1534401804297
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1994,76566565.01063281,85723696.78654107,68967710.96180308
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1994,118539460.6515606,133277897.06253028,106898342.19234504
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1994,2688.1894869515004,3009.68889556684,2421.39993508763
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1994,4230.22632819268,4756.185543793829,3814.7987100383
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1995,78191246.51780714,87404721.71338123,70442028.79956044
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1995,120824162.64823596,135545399.24029616,109044749.1113733
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1995,2709.87571311789,3029.1873212301102,2441.31090790587
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1995,4256.4056277380505,4775.006815648901,3841.43927522356
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1996,79680931.58596143,89002488.11801058,71828887.53890482
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1996,122996485.69888423,137815035.8664447,111070362.70629954
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1996,2726.19868422848,3045.12586852249,2457.54931324948
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1996,4277.2324365261,4792.55109037894,3862.49863485663
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1997,81063455.36860994,90479142.108486,73163553.59062381
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1997,125138393.43656877,139981455.76851535,113114301.73480816
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1997,2738.5408205848,3056.62795829364,2471.66096209306
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1997,4295.8896389459305,4805.43875437675,3883.11327558697
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1998,82412396.211362,91921270.39096113,74468945.14246513
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1998,127288982.828966,142127961.55381978,115167676.76436816
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1998,2749.50682632601,3066.74932465636,2484.49119830684
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1998,4314.10536351814,4817.0311964006405,3903.2874722604997
+Prevalence,Global,Male,All ages,Depressive disorders,Number,1999,83803516.62199214,93459613.55461492,75795668.05503279
+Prevalence,Global,Female,All ages,Depressive disorders,Number,1999,129503079.3464464,144435519.71506473,117257278.54891884
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,1999,2761.60596958475,3079.80663713313,2497.72059463328
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,1999,4333.68455909461,4833.38299546896,3923.89169472555
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2000,85289090.00187358,95120008.15678468,77151328.215577
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2000,131813252.71011722,146899344.6680747,119396614.05104816
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2000,2776.16673034631,3096.16390595015,2511.28193054244
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2000,4355.17515821337,4853.6271088249805,3944.92326680899
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2001,86926658.00970662,96900646.99083802,78598750.14243354
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2001,134291651.97550225,149746233.53670576,121642426.93365972
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2001,2794.63578126932,3115.29307014776,2526.89893457728
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2001,4380.4273134838795,4884.53661732586,3967.82526374665
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2002,88672346.98550946,98817754.81870924,80200378.90331174
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2002,136901084.37648967,152707895.26483414,123975506.21523929
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2002,2815.33688735925,3137.4524271089604,2546.35286853951
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2002,4407.97177187021,4916.923008571151,3991.79111172872
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2003,90469157.57818264,100790787.7286781,81799371.79029945
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2003,139579026.39787918,155742812.94432163,126358146.2475659
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2003,2836.5037477798,3160.1205845982,2564.67763003877
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2003,4435.78487338767,4949.46577308813,4015.6287675809103
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2004,92261420.96412577,102772529.58012629,83346220.5883015
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2004,142272580.00711575,158817675.91394836,128760660.27607712
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2004,2856.41674347428,3181.8410251455502,2580.4018354139102
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2004,4462.19186756196,4981.1069838817,4038.4083223702196
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2005,93963992.18391249,104701313.66476128,84818975.9340282
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2005,144882190.85028264,161750283.1866027,131110934.58325496
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2005,2872.3965323911902,3200.6269988915196,2592.8414352278496
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2005,4484.02747491222,5006.08604568283,4057.8143489026697
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2006,95146486.188611,105909623.6300726,86005959.42049173
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2006,146769487.28769383,163806458.79264832,133012545.33223148
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2006,2871.18706137772,3195.9807789354604,2595.3580398122103
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2006,4481.6728735793,5001.9045269885,4061.59841038827
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2007,95653976.32248312,106494485.02224424,86532905.54032478
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2007,147685009.7011029,164772185.14563087,133930530.67489842
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2007,2848.84270566631,3171.70334693133,2577.19173030052
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2007,4448.68970690445,4963.40370309126,4034.36594180771
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2008,95918725.63050003,106831023.50479674,86874450.23499304
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2008,148229353.4525219,165172170.1699804,134441868.46516308
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2008,2818.7658126534902,3139.44576313626,2552.9814820392
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2008,4404.14629730489,4907.54620949577,3994.49665948418
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2009,96393055.89676592,107183881.75072914,87246626.21860316
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2009,149060559.74185348,165671773.55903286,135265773.23265713
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2009,2795.04786366609,3107.94254751774,2529.8346852448103
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2009,4368.26265332599,4855.0590605692005,3964.00245986444
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2010,97501256.32900964,108200934.5738351,88202754.36114854
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2010,150826996.98576543,167604338.2314756,136973469.90753707
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2010,2791.58479481222,3097.93017149995,2525.3568744209
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2010,4361.59311246192,4846.7578209366,3960.97883587184
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2011,99157241.36654425,110085801.04890156,89621035.07824801
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2011,153347454.56675568,170560015.34186363,139274764.86817855
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2011,2804.84779965866,3113.98252503073,2535.0983909801403
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2011,4378.05972730524,4869.477203690461,3976.28536334027
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2012,100913923.61752878,111861885.0555868,91278695.57672904
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2012,155940154.7236973,173583344.0000844,141383646.64712423
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2012,2819.87361672775,3125.79639239089,2550.63301672508
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2012,4395.57367475227,4892.89226764048,3985.26111727742
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2013,102748625.73206016,113935465.12518978,92980287.40931976
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2013,158591300.10419896,176632159.06179234,143466726.84908307
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2013,2835.9420443057297,3144.70751880077,2566.32830343972
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2013,4413.73408945787,4915.826916314791,3992.8040351563604
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2014,104632066.12037316,116149992.23227964,94624423.92883384
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2014,161287822.1162461,179726091.4665395,145622877.9526651
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2014,2852.7891477003,3166.82494795162,2579.93117885118
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2014,4432.91693100571,4939.68374891493,4002.37359986724
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2015,106538570.59527607,118355227.44422884,96197746.7219586
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2015,164020823.29880792,182764097.28874075,148054078.57286584
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2015,2869.50909961223,3187.77885079818,2590.98942325299
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2015,4452.69452460969,4961.52061016221,4019.2432384426697
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2016,108459584.48978645,120622008.41028808,97706611.2920972
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2016,166682912.55082887,186016207.01115105,150526880.46117902
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2016,2886.10740612414,3209.74926699339,2599.9710012163
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2016,4470.360488656041,4988.870720738911,4037.06299941878
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2017,110397060.0489879,122944799.6717099,99378612.94395757
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2017,169239751.84785375,189346746.87677124,152747810.87650847
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2017,2903.17865076612,3233.1541933384797,2613.4198439127
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2017,4485.63480387058,5018.56300612915,4048.5222248415603
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2018,112340753.5524795,125519744.665204,101191586.18078025
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2018,171802845.29548538,192239382.73824507,154882533.98349863
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2018,2920.9559373933403,3263.62100881449,2631.06802404456
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2018,4502.1708748677,5037.71953530862,4058.7665025390497
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2019,114271099.54427557,127797737.7643727,102925720.77632028
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2019,174484800.4920219,195416066.39289263,157217179.09419996
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2019,2939.25269953736,3287.1815114823303,2647.42969876133
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2019,4523.181257703151,5065.78387613094,4075.5515429572397
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2020,127909079.37273563,144214601.42984414,114255830.6586079
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2020,197389954.68024555,223990053.31523108,176916885.09080288
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2020,3258.0679806412204,3673.3981478383103,2910.29585464848
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2020,5065.8978397051305,5748.5738270886195,4540.46847237336
+Prevalence,Global,Male,All ages,Depressive disorders,Number,2021,131144081.8191975,147879574.77521342,117402031.6193706
+Prevalence,Global,Female,All ages,Depressive disorders,Number,2021,201266251.44691437,228454650.51314396,179872069.0649161
+Prevalence,Global,Male,All ages,Depressive disorders,Rate,2021,3312.22825109226,3734.90666551963,2965.15344399157
+Prevalence,Global,Female,All ages,Depressive disorders,Rate,2021,5118.72338878957,5810.19497532509,4574.61377798555
+Incidence,Global,Male,All ages,Depressive disorders,Number,1990,69855599.40610254,81722125.5939754,60856837.0899848
+Incidence,Global,Female,All ages,Depressive disorders,Number,1990,115660529.02576353,135092932.0385157,101367059.12268148
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1990,2600.9785424840197,3042.81255795145,2265.92182702921
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1990,4368.0420142446,5101.92723431417,3828.2340296892503
+Incidence,Global,Male,All ages,Depressive disorders,Number,1991,72340415.68904741,84328700.42494911,63227823.73735342
+Incidence,Global,Female,All ages,Depressive disorders,Number,1991,118996753.88559522,138820622.5967939,104635483.00241125
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1991,2651.22054116129,3090.58194712464,2317.25106178477
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1991,4427.05537695174,5164.56595353664,3892.77070609101
+Incidence,Global,Male,All ages,Depressive disorders,Number,1992,74706255.74708498,86832440.9221789,65418300.104112834
+Incidence,Global,Female,All ages,Depressive disorders,Number,1992,122226036.01703589,142362591.56868196,107487164.7431755
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1992,2696.83894795545,3134.5849993842103,2361.55082148784
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1992,4481.96084847589,5220.35715540561,3941.4946257885995
+Incidence,Global,Male,All ages,Depressive disorders,Number,1993,76900187.83877614,89272670.19358595,67678600.96498981
+Incidence,Global,Female,All ages,Depressive disorders,Number,1993,125272701.33420332,145731388.8657096,110469593.20322382
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1993,2736.45775239878,3176.7268363601697,2408.31183235114
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1993,4530.23390320717,5270.08096392546,3994.90943416025
+Incidence,Global,Male,All ages,Depressive disorders,Number,1994,78876024.22846165,91301265.97191298,69666224.4353559
+Incidence,Global,Female,All ages,Depressive disorders,Number,1994,128048950.934696,148781851.39751315,113117813.12397078
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1994,2769.27271158158,3205.51278873456,2445.9241719505203
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1994,4569.58417529524,5309.46320726933,4036.74817343031
+Incidence,Global,Male,All ages,Depressive disorders,Number,1995,80625552.73420186,93057102.51550291,71356613.39779061
+Incidence,Global,Female,All ages,Depressive disorders,Number,1995,130498553.47188278,151477150.01313257,115263320.09180288
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1995,2794.24151604184,3225.08200431942,2473.00768600713
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1995,4597.2160305926,5336.25211760598,4060.5077126738497
+Incidence,Global,Male,All ages,Depressive disorders,Number,1996,82194751.55009055,94776278.22430122,72808728.94448927
+Incidence,Global,Female,All ages,Depressive disorders,Number,1996,132781540.92411532,154029931.50017476,117456557.32323378
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1996,2812.2063719172597,3242.6699819946,2491.0735491926202
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1996,4617.5100905155105,5356.42799438471,4084.5800919512003
+Incidence,Global,Male,All ages,Depressive disorders,Number,1997,83645503.72819301,96388108.95645538,74200662.2208514
+Incidence,Global,Female,All ages,Depressive disorders,Number,1997,135039441.68839917,156311443.327606,119599036.71649247
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1997,2825.76933559552,3256.2486979606597,2506.69727168959
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1997,4635.78381076381,5366.032689081309,4105.72845430308
+Incidence,Global,Male,All ages,Depressive disorders,Number,1998,85048528.37508984,97963817.37801608,75501666.01806848
+Incidence,Global,Female,All ages,Depressive disorders,Number,1998,137292393.65440476,158569074.1097898,121762406.8612334
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1998,2837.45552958515,3268.34550378812,2518.94563996485
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1998,4653.14309747103,5374.25689090729,4126.79747170851
+Incidence,Global,Male,All ages,Depressive disorders,Number,1999,86473903.82558757,99537963.56049237,76800702.45670363
+Incidence,Global,Female,All ages,Depressive disorders,Number,1999,139583450.22417104,160985138.74268335,123950406.9278053
+Incidence,Global,Male,All ages,Depressive disorders,Rate,1999,2849.604153191,3280.1085855247798,2530.83983729957
+Incidence,Global,Female,All ages,Depressive disorders,Rate,1999,4671.01358511627,5387.19861746681,4147.87020746826
+Incidence,Global,Male,All ages,Depressive disorders,Number,2000,87976658.42828473,101214496.83139192,78133659.08461273
+Incidence,Global,Female,All ages,Depressive disorders,Number,2000,141946537.95386854,163612832.60155725,126142233.2683782
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2000,2863.647298503,3294.54000184407,2543.25687923458
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2000,4689.9839218035695,5405.84902853651,4167.80186693496
+Incidence,Global,Male,All ages,Depressive disorders,Number,2001,89636922.0510277,103116272.40446994,79583787.01336041
+Incidence,Global,Female,All ages,Depressive disorders,Number,2001,144488859.36674106,166518870.1994983,128270590.69244976
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2001,2881.76901565316,3315.1214033843003,2558.5672322939
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2001,4713.04758526362,5431.63924564293,4184.02775392485
+Incidence,Global,Male,All ages,Depressive disorders,Number,2002,91424334.87621003,105152634.63678938,81162402.62125656
+Incidence,Global,Female,All ages,Depressive disorders,Number,2002,147186225.49780914,169778957.7292449,130521205.4404926
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2002,2902.71218851736,3338.58413767193,2576.89701168807
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2002,4739.13504891044,5466.580900630031,4202.5510012028
+Incidence,Global,Male,All ages,Depressive disorders,Number,2003,93256704.60777026,107252740.29600766,82749701.92054167
+Incidence,Global,Female,All ages,Depressive disorders,Number,2003,149942188.71731654,172983440.40354374,132786807.01854676
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2003,2923.90245699962,3362.72391556617,2594.47358534796
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2003,4765.1234555754,5497.3683947422605,4219.92992184438
+Incidence,Global,Male,All ages,Depressive disorders,Number,2004,95049631.76018845,109313066.2927117,84239558.5755207
+Incidence,Global,Female,All ages,Depressive disorders,Number,2004,152673078.00616705,176086972.22604942,135019358.57388407
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2004,2942.7398449286297,3384.33626510507,2608.05961000278
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2004,4788.38977293235,5522.735690963,4234.70414159696
+Incidence,Global,Male,All ages,Depressive disorders,Number,2005,96695625.82021073,111170131.0909142,85682284.69569843
+Incidence,Global,Female,All ages,Depressive disorders,Number,2005,155249174.0561552,178986723.97808853,137178863.070357
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2005,2955.9001682234,3398.3730536481703,2619.23202417336
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2005,4804.88014323722,5539.54480707462,4245.61353866013
+Incidence,Global,Male,All ages,Depressive disorders,Number,2006,97565095.66473158,112110786.34645066,86590143.91023368
+Incidence,Global,Female,All ages,Depressive disorders,Number,2006,156719749.98665965,180792363.7437831,138808523.18147948
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2006,2944.17220788747,3383.1101083514504,2612.98667766942
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2006,4785.50865884392,5520.57684001143,4238.5812232526705
+Incidence,Global,Male,All ages,Depressive disorders,Number,2007,97448518.7685813,111820623.7148848,86731619.52836952
+Incidence,Global,Female,All ages,Depressive disorders,Number,2007,156732350.11240977,180631741.5189381,139184309.41999987
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2007,2902.28919429255,3330.3306402990597,2583.10998814112
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2007,4721.221159108701,5441.138344791159,4192.62459969716
+Incidence,Global,Male,All ages,Depressive disorders,Number,2008,96974678.63482574,111086335.36315264,86433197.80657408
+Incidence,Global,Female,All ages,Depressive disorders,Number,2008,156189294.95908907,179156284.20428237,139090071.0756227
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2008,2849.79712805928,3264.4967113183598,2540.01438670091
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2008,4640.64970298251,5323.0380308575095,4132.60266776908
+Incidence,Global,Male,All ages,Depressive disorders,Number,2009,96809046.6320171,110639388.54568508,86431942.70870794
+Incidence,Global,Female,All ages,Depressive disorders,Number,2009,156084344.1216709,178535267.55832875,139400251.1038431
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2009,2807.11008127141,3208.1396705913,2506.21182794755
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2009,4574.09667839946,5232.02745868685,4085.16452518193
+Incidence,Global,Male,All ages,Depressive disorders,Number,2010,97611804.65261152,111296845.40215904,87335883.46114448
+Incidence,Global,Female,All ages,Depressive disorders,Number,2010,157437992.49373454,179776150.89110214,140971814.06352973
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2010,2794.74993371276,3186.57003030628,2500.53725963204
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2010,4552.76891686247,5198.74052511664,4076.6023693276898
+Incidence,Global,Male,All ages,Depressive disorders,Number,2011,99268760.38236852,113283285.95080984,88529775.44544598
+Incidence,Global,Female,All ages,Depressive disorders,Number,2011,160042170.79423773,182896161.80443916,142919469.80157408
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2011,2808.0023233408897,3204.4293584435895,2504.23007377266
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2011,4569.19343463728,5221.67337264891,4080.34144912201
+Incidence,Global,Male,All ages,Depressive disorders,Number,2012,101116277.32135408,115602276.00666764,90011882.45666283
+Incidence,Global,Female,All ages,Depressive disorders,Number,2012,162880352.92197457,186483922.55063552,145131871.5674448
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2012,2825.52805815871,3230.31546548902,2515.2340076830997
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2012,4591.20098159932,5256.52819942693,4090.91446112592
+Incidence,Global,Male,All ages,Depressive disorders,Number,2013,103085975.75163914,117999489.7919997,91823286.88670357
+Incidence,Global,Female,All ages,Depressive disorders,Number,2013,165851849.088379,190233424.3640965,147360812.39015597
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2013,2845.2531674215397,3256.8777628267703,2534.39418846745
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2013,4615.80149503812,5294.36198277239,4101.17982934309
+Incidence,Global,Male,All ages,Depressive disorders,Number,2014,105102267.26341172,120398537.60211556,93190165.2393519
+Incidence,Global,Female,All ages,Depressive disorders,Number,2014,168855958.686769,194130196.3676068,149477855.92856514
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2014,2865.6091632828397,3282.66136955718,2540.82617236453
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2014,4640.92346429162,5335.57352939633,4108.3257846869
+Incidence,Global,Male,All ages,Depressive disorders,Number,2015,107082166.8678808,122687814.49911964,94614887.10596536
+Incidence,Global,Female,All ages,Depressive disorders,Number,2015,171769747.23658532,197986380.27905804,151436862.0448279
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2015,2884.1503177367,3304.4727195952405,2548.35669365917
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2015,4663.05556594223,5374.76189721248,4111.07609929903
+Incidence,Global,Male,All ages,Depressive disorders,Number,2016,109029154.99379984,125347620.23301885,96004748.82730237
+Incidence,Global,Female,All ages,Depressive disorders,Number,2016,174539305.16603476,201874477.91410005,153638108.80024132
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2016,2901.26366601279,3335.4977044801303,2554.68447456257
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2016,4681.065392913561,5414.182389331991,4120.50473933852
+Incidence,Global,Male,All ages,Depressive disorders,Number,2017,110995581.95920706,128264233.46622422,97535476.8154336
+Incidence,Global,Female,All ages,Depressive disorders,Number,2017,177242951.53598112,205827619.88845757,155859606.0628672
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2017,2918.91834556409,3373.04258003596,2564.9497718255298
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2017,4697.75654637741,5455.38223312644,4130.999164437861
+Incidence,Global,Male,All ages,Depressive disorders,Number,2018,112971423.6026413,131402369.05511738,98884232.82873411
+Incidence,Global,Female,All ages,Depressive disorders,Number,2018,179966642.6499831,209627689.22979265,158419696.80246615
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2018,2937.3538995691497,3416.5742879746304,2571.0748580723
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2018,4716.10685837559,5493.387931922631,4151.45944598729
+Incidence,Global,Male,All ages,Depressive disorders,Number,2019,114941549.06472588,134400997.8877812,100175876.89751948
+Incidence,Global,Female,All ages,Depressive disorders,Number,2019,182804019.75543076,213857144.97835773,160429879.4257908
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2019,2956.49783475305,3457.02892015241,2576.69890089288
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2019,4738.8409400643895,5543.83320073913,4158.83459045187
+Incidence,Global,Male,All ages,Depressive disorders,Number,2020,134810979.38558498,158275103.44325033,117171740.04364008
+Incidence,Global,Female,All ages,Depressive disorders,Number,2020,216558489.68953255,253363106.5111136,189053318.18359995
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2020,3433.87144625701,4031.54372770076,2984.56916697637
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2020,5557.8470893574995,6502.4160728686,4851.94293563123
+Incidence,Global,Male,All ages,Depressive disorders,Number,2021,137840474.82117078,161858924.2842028,119932921.13953274
+Incidence,Global,Female,All ages,Depressive disorders,Number,2021,219598254.81102055,257504344.051236,191963482.3443997
+Incidence,Global,Male,All ages,Depressive disorders,Rate,2021,3481.35507537497,4087.97480045387,3029.0746187238897
+Incidence,Global,Female,All ages,Depressive disorders,Rate,2021,5584.95383581495,6549.00411337783,4882.12981463981
